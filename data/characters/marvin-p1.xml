@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="100" y="340" scale="2.5" flipX="true" camx="100" camy="200" isPlayer="true" icon="marvinp1" color="#CC3232" holdTime="6">
+	<anim name="idle" anim="i"/>
+	<anim name="singDOWN" anim="d" x="-16.4" y="-20.6"/>
+	<anim name="singRIGHT" anim="r" x="-24" y="2"/>
+	<anim name="singLEFT" anim="l" x="8" y="-4.8"/>
+	<anim name="singUP" anim="up" x="-16.2" y="13.4"/>
+</character>
