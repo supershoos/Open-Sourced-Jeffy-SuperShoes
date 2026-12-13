@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Heroic Packer v0.1.0 https://heroicpacker.heroeyad.dev
+-->
+<TextureAtlas imagePath="icon.png" width="103" height="1501" spritePadding="3" borderPadding="1">
+	<SubTexture name="icon-l2n0000" x="1" y="193" width="101" height="92" frameX="-6" frameY="-1" frameWidth="118" frameHeight="102"/>
+	<SubTexture name="icon-l2n0001" x="1" y="193" width="101" height="92" frameX="-6" frameY="-1" frameWidth="118" frameHeight="102"/>
+	<SubTexture name="icon-l2n0002" x="1" y="1" width="101" height="93" frameX="-17" frameY="-7" frameWidth="118" frameHeight="102"/>
+	<SubTexture name="icon-l2n0003" x="1" y="1" width="101" height="93" frameX="-17" frameY="-7" frameWidth="118" frameHeight="102"/>
+	<SubTexture name="icon-l2n0004" x="1" y="1225" width="99" height="90" frameX="0" frameY="-12" frameWidth="118" frameHeight="102"/>
+	<SubTexture name="icon-l2n0005" x="1" y="1225" width="99" height="90" frameX="0" frameY="-12" frameWidth="118" frameHeight="102"/>
+	<SubTexture name="icon-l2n0006" x="1" y="949" width="100" height="89" frameX="-2" frameY="-3" frameWidth="118" frameHeight="102"/>
+	<SubTexture name="icon-l2n0007" x="1" y="949" width="100" height="89" frameX="-2" frameY="-3" frameWidth="118" frameHeight="102"/>
+	<SubTexture name="icon-l2n0008" x="1" y="1411" width="99" height="89" frameX="-5" frameY="-1" frameWidth="118" frameHeight="102"/>
+	<SubTexture name="icon-l2n0009" x="1" y="1411" width="99" height="89" frameX="-5" frameY="-1" frameWidth="118" frameHeight="102"/>
+	<SubTexture name="icon-l2n0010" x="1" y="1041" width="100" height="89" frameX="-5" frameY="0" frameWidth="118" frameHeight="102"/>
+	<SubTexture name="icon-l2n0011" x="1" y="1041" width="100" height="89" frameX="-5" frameY="0" frameWidth="118" frameHeight="102"/>
+	<SubTexture name="icon-losing0000" x="1" y="288" width="101" height="92" frameX="0" frameY="0" frameWidth="101" frameHeight="93"/>
+	<SubTexture name="icon-losing0001" x="1" y="288" width="101" height="92" frameX="0" frameY="0" frameWidth="101" frameHeight="93"/>
+	<SubTexture name="icon-losing0002" x="1" y="288" width="101" height="92" frameX="0" frameY="0" frameWidth="101" frameHeight="93"/>
+	<SubTexture name="icon-losing0003" x="1" y="288" width="101" height="92" frameX="0" frameY="0" frameWidth="101" frameHeight="93"/>
+	<SubTexture name="icon-losing0004" x="1" y="288" width="101" height="92" frameX="0" frameY="0" frameWidth="101" frameHeight="93"/>
+	<SubTexture name="icon-losing0005" x="1" y="668" width="100" height="92" frameX="0" frameY="0" frameWidth="101" frameHeight="93"/>
+	<SubTexture name="icon-losing0006" x="1" y="668" width="100" height="92" frameX="0" frameY="0" frameWidth="101" frameHeight="93"/>
+	<SubTexture name="icon-losing0007" x="1" y="668" width="100" height="92" frameX="0" frameY="0" frameWidth="101" frameHeight="93"/>
+	<SubTexture name="icon-losing0008" x="1" y="668" width="100" height="92" frameX="0" frameY="0" frameWidth="101" frameHeight="93"/>
+	<SubTexture name="icon-losing0009" x="1" y="668" width="100" height="92" frameX="0" frameY="0" frameWidth="101" frameHeight="93"/>
+	<SubTexture name="icon-n2l0000" x="1" y="1318" width="99" height="90" frameX="0" frameY="-8" frameWidth="127" frameHeight="112"/>
+	<SubTexture name="icon-n2l0001" x="1" y="1318" width="99" height="90" frameX="0" frameY="-8" frameWidth="127" frameHeight="112"/>
+	<SubTexture name="icon-n2l0002" x="1" y="97" width="101" height="93" frameX="-13" frameY="-19" frameWidth="127" frameHeight="112"/>
+	<SubTexture name="icon-n2l0003" x="1" y="97" width="101" height="93" frameX="-13" frameY="-19" frameWidth="127" frameHeight="112"/>
+	<SubTexture name="icon-n2l0004" x="1" y="383" width="101" height="92" frameX="-26" frameY="-9" frameWidth="127" frameHeight="112"/>
+	<SubTexture name="icon-n2l0005" x="1" y="383" width="101" height="92" frameX="-26" frameY="-9" frameWidth="127" frameHeight="112"/>
+	<SubTexture name="icon-n2l0006" x="1" y="478" width="101" height="92" frameX="-11" frameY="0" frameWidth="127" frameHeight="112"/>
+	<SubTexture name="icon-n2l0007" x="1" y="478" width="101" height="92" frameX="-11" frameY="0" frameWidth="127" frameHeight="112"/>
+	<SubTexture name="icon-n2l0008" x="1" y="573" width="101" height="92" frameX="-1" frameY="-3" frameWidth="127" frameHeight="112"/>
+	<SubTexture name="icon-n2l0009" x="1" y="573" width="101" height="92" frameX="-1" frameY="-3" frameWidth="127" frameHeight="112"/>
+	<SubTexture name="icon-n2l0010" x="1" y="668" width="100" height="92" frameX="0" frameY="-4" frameWidth="127" frameHeight="112"/>
+	<SubTexture name="icon-n2l0011" x="1" y="668" width="100" height="92" frameX="0" frameY="-4" frameWidth="127" frameHeight="112"/>
+	<SubTexture name="icon-neutral0000" x="1" y="763" width="100" height="90" frameX="0" frameY="0" frameWidth="100" frameHeight="90"/>
+	<SubTexture name="icon-neutral0001" x="1" y="856" width="100" height="90" frameX="0" frameY="0" frameWidth="100" frameHeight="90"/>
+	<SubTexture name="icon-neutral0002" x="1" y="763" width="100" height="90" frameX="0" frameY="0" frameWidth="100" frameHeight="90"/>
+	<SubTexture name="icon-neutral0003" x="1" y="763" width="100" height="90" frameX="0" frameY="0" frameWidth="100" frameHeight="90"/>
+	<SubTexture name="icon-neutral0004" x="1" y="763" width="100" height="90" frameX="0" frameY="0" frameWidth="100" frameHeight="90"/>
+	<SubTexture name="icon-neutral0005" x="1" y="1133" width="100" height="89" frameX="0" frameY="0" frameWidth="100" frameHeight="90"/>
+	<SubTexture name="icon-neutral0006" x="1" y="1133" width="100" height="89" frameX="0" frameY="0" frameWidth="100" frameHeight="90"/>
+	<SubTexture name="icon-neutral0007" x="1" y="1133" width="100" height="89" frameX="0" frameY="0" frameWidth="100" frameHeight="90"/>
+	<SubTexture name="icon-neutral0008" x="1" y="1133" width="100" height="89" frameX="0" frameY="0" frameWidth="100" frameHeight="90"/>
+	<SubTexture name="icon-neutral0009" x="1" y="1133" width="100" height="89" frameX="0" frameY="0" frameWidth="100" frameHeight="90"/>
+</TextureAtlas>
